@@ -1,0 +1,29 @@
+:root {
+  --bg-dark: #0f0f0f;
+  --bg-card: #161616;
+  --bg-elevated: #1c1c1c;
+  --accent: #ff4655;
+  --accent-dim: #cc3542;
+  --text: #ece8e1;
+  --text-muted: #8b8685;
+  --border: #2a2a2a;
+  --win: #0acf83;
+  --loss: #ff4655;
+  font-family: 'Outfit', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-dark);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}

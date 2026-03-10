@@ -1,0 +1,120 @@
+.player-profile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 1rem;
+}
+
+.player-profile-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  max-width: 420px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.player-profile-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-family: inherit;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.player-profile-title {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.player-profile-error {
+  color: var(--loss);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.player-profile-loading {
+  color: var(--text-muted);
+  padding: 1rem 0;
+}
+
+.player-profile-rank {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: var(--bg-elevated);
+  border-radius: 8px;
+}
+
+.player-profile-rank-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.player-profile-rank-name {
+  display: block;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.player-profile-rank-rr {
+  font-size: 0.95rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.player-profile-history h4 {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.player-profile-matches {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.player-profile-match-row {
+  display: grid;
+  grid-template-columns: 80px 70px 1fr 75px;
+  gap: 0.5rem;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.8rem;
+  background: var(--bg-elevated);
+  border-radius: 6px;
+  border-left: 3px solid var(--border);
+}
+
+.player-profile-match-row.win {
+  border-left-color: var(--win);
+}
+
+.player-profile-match-row.loss {
+  border-left-color: var(--loss);
+}
+
+@media (max-width: 480px) {
+  .player-profile-match-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

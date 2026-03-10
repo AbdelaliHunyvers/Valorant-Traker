@@ -1,0 +1,66 @@
+.agent-for-game {
+  margin-bottom: 0.5rem;
+}
+
+.agent-for-game-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.agent-for-game-loading {
+  color: var(--text-muted);
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.agent-for-game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 0.5rem;
+}
+
+.agent-for-game-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.4rem;
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  font-family: inherit;
+  color: var(--text);
+}
+
+.agent-for-game-tile:hover {
+  border-color: var(--text-muted);
+  background: var(--bg-elevated);
+}
+
+.agent-for-game-tile.selected {
+  border-color: var(--accent);
+  background: rgba(255, 70, 85, 0.12);
+}
+
+.agent-for-game-icon {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.agent-for-game-name {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.agent-for-game-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
